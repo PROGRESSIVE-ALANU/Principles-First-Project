@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tempo | Emotion</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;700&display=swap" rel="stylesheet">
+    <style>
+        body { background-color: #0d0d0d; color: #e0e0e0; font-family: 'Space Grotesk', sans-serif; }
+        .navbar { border-bottom: 1px solid #333; padding: 20px; background: black; }
+        .navbar-brand { font-size: 2rem; font-weight: bold; letter-spacing: -1px; color: #1DB954 !important; }
+        .nav-link { font-size: 1.1rem; text-transform: uppercase; color: #888 !important; margin-left: 20px; }
+        .nav-link:hover, .nav-link.active { color: #fff !important; }
+        .page-header { padding: 80px 0; border-bottom: 1px solid #333; }
+        iframe { width: 100%; height: 600px; border: none; background: #111; border-radius: 10px; margin-top: 30px; }
+        .insight-box { margin-top: 20px; padding: 20px; background: #151515; border-left: 4px solid #1DB954; }
+    </style>
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg">
+        <div class="container-fluid">
+            <a class="navbar-brand" href="index.html">TEMPO.</a>
+            <div class="collapse navbar-collapse justify-content-end">
+                <ul class="navbar-nav">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="emotional.html">Emotion</a></li>
+                    <li class="nav-item"><a class="nav-link" href="structural.html">Structure</a></li>
+                    <li class="nav-item"><a class="nav-link" href="market.html">Market</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <div class="container pb-5">
+        <div class="row page-header">
+            <div class="col-12">
+                <h1>THE EMOTIONAL LANDSCAPE</h1>
+                <p class="lead">Analyzing Valence, Key Signatures, and Acoustic Energy.</p>
+            </div>
+        </div>
+
+        <div class="row mt-5"><div class="col-12">
+            <h2>01. The Depression Index</h2>
+            <iframe src="chart4_sadness.html"></iframe>
+            <div class="insight-section">
+    <div class="insight-title">Insight: The "Moody Pop" Phenomenon</div>
+    <p class="insight-box">
+        <strong>1. Statistical Decline:</strong> The trendline is undeniable. In 2000, the average Valence (positivity) score was approximately <strong>0.65</strong>. By 2019, it plummeted to below <strong>0.50</strong>.
+        <br><br>
+        <strong>2. The Cultural Shift:</strong> This correlates with the transition from the "Optimistic Pop" of the early 2000s (Outkast, Black Eyed Peas) to the "Atmospheric Pop" of the late 2010s (Billie Eilish, Drake).
+        <br><br>
+        <strong>3. The Streaming Incentive:</strong> Spotify's algorithm prioritizes "Mood" playlists (e.g., "Chill Hits" or "Sad Banger"). To get playlisted, artists are incentivized to write lower-valence tracks that sustain a listener's mood rather than high-energy tracks that might cause fatigue.
+    </p>
+</div>
+
+        <div class="row mt-5"><div class="col-12">
+            <h2>02. Major vs. Minor Keys</h2>
+            <p>Are we shifting from happy (Major) to sad (Minor) tones?</p>
+            <iframe src="chart9_keys.html"></iframe>
+            <div class="insight-section">
+    <div class="insight-title">Insight: The Rise of Minor Key Dominance</div>
+    <p class="insight-box">
+        <strong>1. Theory of Emotion:</strong> In music theory, Major keys generally signify happiness/triumph, while Minor keys signify sadness/tension.
+        <br><br>
+        <strong>2. The Market Shift:</strong> Our data shows a massive surge in Minor key composition. The modern "Cool" aesthetic is defined by Minor scales.
+        <br><br>
+        <strong>3. Rejection of Cheesy:</strong> Major key melodies, once the staple of radio pop, are now culturally viewed as "cheesy" or "dated" by Gen Z audiences, leading to a homogenization of emotional tone.
+    </p>
+</div>
+
+        <div class="row mt-5"><div class="col-12">
+            <h2>03. The Death of Acoustic Energy</h2>
+            <p>Can a song be acoustic AND high energy?</p>
+            <iframe src="chart11_acoustic_energy.html"></iframe>
+            <div class="insight-section">
+    <div class="insight-title">Insight: The Extinction of "Rock" Energy</div>
+    <p class="insight-box">
+        <strong>1. The "Dead Zone":</strong> The heatmap reveals a massive gap in the center. Modern hits are either High Energy/Synthetic (Top Left) or Low Energy/Acoustic (Bottom Right).
+        <br><br>
+        <strong>2. Death of Organic Instruments:</strong> There are almost zero songs that are both Acoustic and High Energy. This signals the death of Rock and Roll on the charts. High energy now requires computers (Synths/Drums), not guitars.
+        <br><br>
+        <strong>3. Binary Choice:</strong> Producers are forced into a binary choice: make a loud club banger with no real instruments, or a sad ballad with a piano. The middle ground has vanished.
+    </p>
+</div>
+
+        <div class="row mt-5"><div class="col-12">
+            <h2>04. Temporal Migration (Interactive)</h2>
+            <iframe src="chart1_bubble.html"></iframe>
+        </div></div>
+        <div class="insight-section">
+    <div class="insight-title">Insight: From the Club to the Bedroom</div>
+    <p class="insight-box">
+        <strong>1. Physical Migration:</strong> By animating the chart, we watch the data cluster migrate from the Top-Right (Happy/Fast) in 2005 to the Bottom-Left (Sad/Slow) in 2019.
+        <br><br>
+        <strong>2. Bedroom Pop:</strong> This visualizes the rise of "Lo-Fi" aesthetics. Modern production values minimalism over maximalism.
+        <br><br>
+        <strong>3. The Outliers:</strong> Note how the few "Happy" songs in recent years become massive outliers, proving that joy is now the exception, not the rule.
+    </p>
+</div>
+</body>
+</html>

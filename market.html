@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tempo | Market</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;700&display=swap" rel="stylesheet">
+    <style>
+        body { background-color: #0d0d0d; color: #e0e0e0; font-family: 'Space Grotesk', sans-serif; }
+        .navbar { border-bottom: 1px solid #333; padding: 20px; background: black; }
+        .navbar-brand { font-size: 2rem; font-weight: bold; letter-spacing: -1px; color: #1DB954 !important; }
+        .nav-link { font-size: 1.1rem; text-transform: uppercase; color: #888 !important; margin-left: 20px; }
+        .nav-link:hover, .nav-link.active { color: #fff !important; }
+        .page-header { padding: 80px 0; border-bottom: 1px solid #333; }
+        iframe { width: 100%; height: 600px; border: none; background: #111; border-radius: 10px; margin-top: 30px; }
+        .insight-box { margin-top: 20px; padding: 20px; background: #151515; border-left: 4px solid #1DB954; }
+    </style>
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg">
+        <div class="container-fluid">
+            <a class="navbar-brand" href="index.html">TEMPO.</a>
+            <div class="collapse navbar-collapse justify-content-end">
+                <ul class="navbar-nav">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="emotional.html">Emotion</a></li>
+                    <li class="nav-item"><a class="nav-link" href="structural.html">Structure</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="market.html">Market</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <div class="container pb-5">
+        <div class="row page-header">
+            <div class="col-12">
+                <h1>MARKET FORCES</h1>
+                <p class="lead">Artist Dominance and The Rise of Rap.</p>
+            </div>
+        </div>
+
+        <div class="row mt-5"><div class="col-12">
+            <h2>01. The Oligopoly</h2>
+            <iframe src="chart7_artists.html"></iframe>
+            <div class="insight-section">
+    <div class="insight-title">Insight: The Superstar Oligopoly</div>
+    <p class="insight-box">
+        <strong>1. The Pareto Principle:</strong> A tiny fraction of artists (Rihanna, Drake, Katy Perry) account for a disproportionate amount of chart dominance.
+        <br><br>
+        <strong>2. Algorithmic Feedback:</strong> Streaming algorithms create a "rich get richer" loop. If you are famous, the algorithm recommends you, keeping you famous.
+        <br><br>
+        <strong>3. Market Barriers:</strong> Despite the internet "democratizing" music, the mainstream charts are more centralized and harder to break into than ever before.
+    </p>
+</div>
+        </div></div>
+
+        <div class="row mt-5"><div class="col-12">
+            <h2>02. The Rise of "Speechiness"</h2>
+            <p>Tracking the Hip-Hop takeover through lyric density.</p>
+            <iframe src="chart8_speechiness.html"></iframe>
+            <div class="insight-box">As time progresses (x-axis), we see a higher density of high-speechiness songs, indicating the market shift from Melodic Pop to Hip-Hop/Rap.</div>
+            <div class="insight-section">
+    <div class="insight-title">Insight: The Death of Melody</div>
+    <p class="insight-box">
+        <strong>1. The Rise of Rap:</strong> As we move right on the timeline, the density of high-speechiness songs increases dramatically.
+        <br><br>
+        <strong>2. Rhythmic Vocals:</strong> Even "Pop" singers (like Ariana Grande) now use staccato, rhythmic vocal deliveries that mimic Migos-style flows.
+        <br><br>
+        <strong>3. Cultural Dominance:</strong> Hip-Hop has statistically replaced Rock and standard Pop as the default sound of American culture.
+    </p>
+</div>
+        </div></div>
+
+        <div class="row mt-5"><div class="col-12">
+            <h2>03. The Correlation Matrix</h2>
+            <iframe src="chart6_heatmap.html" style="height: 800px;"></iframe>
+            <div class="insight-section">
+    <div class="insight-title">Insight: The Formula for Success</div>
+    <p class="insight-box">
+        <strong>1. Loudness = Energy:</strong> The correlation of <strong>0.76</strong> between Loudness and Energy proves you cannot have a hit song that is energetic but quiet. Compression is mandatory.
+        <br><br>
+        <strong>2. The Acoustic Penalty:</strong> The negative correlation (<strong>-0.73</strong>) between Acousticness and Energy confirms that using real instruments is a statistical disadvantage for creating high-energy hits.
+        <br><br>
+        <strong>3. Danceability Independence:</strong> Interestingly, Danceability does not strongly correlate with Tempo. This proves you can make a danceable song at any speed (trap vs. house).
+    </p>
+</div>
+        </div></div>
+    </div>
+</body>
+</html>
